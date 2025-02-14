@@ -36,13 +36,13 @@
 ![image](https://github.com/user-attachments/assets/2d2eac4f-69d1-449a-89c4-7ad15f0cb39f)
 
 4. 填写ADB连接相关信息，点击“OK”
-    a. Server：ADB地址+端口，*必填*
-    b. Database：登录时指定的默认DB名称，可选
-    c. 超时参数，均为可选，默认空值代表不指定，根据业务需要填写恰当的值
-        i. Connection timeout in seconds：连接超时秒数，比如 10
-        ii. Read timeout in seconds：读超时秒数，比如 60
-        iii. Write timeout in seconds：写超时秒数，比如 60
-    d. Data Connectivity mode：根据需要选择Import或DirectQuery模式
+    * Server：ADB地址+端口，*必填*
+    * Database：登录时指定的默认DB名称，可选
+    * 超时参数，均为可选，默认空值代表不指定，根据业务需要填写恰当的值
+        * Connection timeout in seconds：连接超时秒数，比如 10
+        * Read timeout in seconds：读超时秒数，比如 60
+        * Write timeout in seconds：写超时秒数，比如 60
+    * Data Connectivity mode：根据需要选择Import或DirectQuery模式
 
 ![image](https://github.com/user-attachments/assets/cbe55360-ca46-4ecb-9af5-47bc8b3ea9f7)
 
